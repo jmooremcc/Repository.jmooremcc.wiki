@@ -26,3 +26,40 @@ b.	On the right, is the frequency section where you determine how often the play
 c.	Once you have selected the frequency, click the select button on your remote. The cursor will now move to the “Submit” button. Clicking the “Submit” button will store the TV show in the Playlist.
 
 <img src="https://github.com/jmooremcc/Repository.jmooremcc/blob/master/images/EPG_Capture3.png" width=500>
+
+## Reviewing the Playlist
+You may review/edit the Playlist at any time by clicking the activation button on your remote.
+Please note that this can only be done outside the EPG.
+Once the Playlist is displayed, you can use your remote’s arrow keys to scroll through the list.
+![](https://github.com/jmooremcc/Repository.jmooremcc/blob/master/images/LTVPL%20Viewer.png)
+
+## Editing/Modifying a Playlist Item
+Once you have selected an item in the list, click the “Select” button on your remote to edit/modify the item.
+The “Edit/Modification” dialog has four functions:
+1.	Skip Event
+2.	Suspend Event
+3.	Edit Event
+4.	Delete Event
+![](https://github.com/jmooremcc/Repository.jmooremcc/blob/master/images/EPG_ContextMenu2.png)
+
+### Skip Event
+This function moves the event to the next occurrence.<br>
+
+Examples:
+  * If the frequency is “Daily”, the item’s alarm time will be incremented by 24 hours (i.e. the next day).
+  * If the frequency is “Weekly”, the item’s alarm time will be incremented by 7 days (i.e. one week).
+  * If the Frequency is set to Once, the item will be deleted. 
+
+### Suspend Event
+This function is used to temporarily disable an event.<br>
+This means that the item will be ignored until it is re-enabled.<br>
+To enable a suspended event, simply click “Enable Event” in the “Modification” dialog.
+
+### Edit Event
+This function allows limited editing of an event.<br>
+You can change the Frequency of occurrence or modify the event’s Expiration Date.<br>
+Click the “Submit” button to save your changes or the “Cancel” button to discard your changes.
+
+### Delete Event
+This function deletes the current event.
+
