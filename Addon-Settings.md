@@ -25,3 +25,11 @@ The following procedure will set the button on your remote:
 1.	Click the “Set Addon Activation Key” button
 2.	You will have 5 seconds to press the button on your remote that will be assigned.<br>The key number of the remote button will be stored in the “Activation Key” field.
 3.	You can also manually enter a button number by clicking on the “Activation Key” field and entering the value.
+
+## Daily Stop Command
+![](https://github.com/jmooremcc/Repository.jmooremcc/blob/master/images/SettingsDSCTab.png)
+This section is used to activate a daily stop command in the Playlist.<br>This command will stop the player at the designated time each day.
+Activating the Daily Stop Command:
+1.	Click the Activate button
+2.	Enter the time (24 hour time) you want the event to fire.
+3.	Example: Entering 23:59 will cause the Daily Stop Command to run at 11;59 PM each evening.
