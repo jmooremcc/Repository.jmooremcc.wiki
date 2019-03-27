@@ -17,3 +17,11 @@ a.	The Countdown Dialog informs the user that a channel change is about to occur
 The timer in the dialog displays the amount of time you have to cancel the event which is done by hitting select on your remote.
 4.	Preroll Time: Default value 5 seconds.<br>
 a.	The Preroll Time determines how many seconds before the program starts begore the addon changes the channel.<br>The default value of 5 seconds means that the command to change the channel will occur 5 seconds before the program starts.
+
+## Set Activation Key Section
+![](https://github.com/jmooremcc/Repository.jmooremcc/blob/master/images/SettingsActivationTab.png)
+This section sets the button on your remote that will activate the Playlist Addon.
+The following procedure will set the button on your remote:
+1.	Click the “Set Addon Activation Key” button
+2.	You will have 5 seconds to press the button on your remote that will be assigned.<br>The key number of the remote button will be stored in the “Activation Key” field.
+3.	You can also manually enter a button number by clicking on the “Activation Key” field and entering the value.
