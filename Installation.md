@@ -1,7 +1,9 @@
 1.	Install the jmooremcc repository: https://github.com/jmooremcc/Repository.jmooremcc/blob/master/jmooremcc.repo.zip
-2.	Verify that your Kodi Regional Time Format settings look like this:
+2.	Verify that your **Kodi Regional Time Format** settings look like this:
 
-      ![](https://github.com/jmooremcc/Repository.jmooremcc/blob/master/images/RegionalTimeFormat_small.png)
+      ![](https://github.com/jmooremcc/Repository.jmooremcc/blob/master/images/RegionalTimeFormat_small.png)<br>
+      Please note that you are not required to use a US date format.<br>
+      The playlist manager will display all dates in the date format you have selected.
 
 3. Use the repository from step 1 to install the Live TV Playlist Addon:
    * Click on Addons->Install From Repository
