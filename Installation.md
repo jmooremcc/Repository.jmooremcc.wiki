@@ -1,7 +1,7 @@
 1.	Install the jmooremcc repository: https://github.com/jmooremcc/Repository.jmooremcc/blob/master/jmooremcc.repo.zip
 2.	Verify that your **Kodi Regional Time Format** settings look like this:
 
-      ![](https://github.com/jmooremcc/Repository.jmooremcc/blob/master/images/RegionalTimeFormat_small.png)<br>
+      ![](https://github.com/jmooremcc/Repository.jmooremcc/blob/master/images/RegionalTimeFormat_small_hilited.png)<br>
       Please note that you are not required to use a US date format.<br>
       The playlist manager will display all dates in the date format you have selected.
 
