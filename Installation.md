@@ -14,8 +14,11 @@
  
  ![](https://github.com/jmooremcc/Repository.jmooremcc/blob/master/images/AddonActivationKey.png)
         
-   - Click the “Set Addon Activation Key” button.
-   - Click the button on your remote that you want to use to activate the Live TV Playlist.
-   - Click OK
+   * Click the “Set Addon Activation Key” button.
+   * Click the button on your remote that you want to use to activate the Live TV Playlist.
+   * Click OK
+4. Go to your PVR & Live TV Settings and make sure you have the following on:
+   * Use channel order from backend
+   * Use channel numbers from backend
 
 The installation is now complete!
